@@ -1,0 +1,1 @@
+- `VeilType` feature is unique so we eliminate that since it is useless.
