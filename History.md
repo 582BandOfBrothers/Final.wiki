@@ -1,1 +1,2 @@
 - Remove `PassengerId`, `Ticket`, `Cabin` data since they're useless.
+- `Cabin` and `Ticket` data are incomplete.
