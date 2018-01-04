@@ -1,0 +1,1 @@
+- Remove passenger_id, ticket, cabin data since they're useless.
