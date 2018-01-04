@@ -1,1 +1,1 @@
-- Remove passenger_id, ticket, cabin data since they're useless.
+- Remove `PassengerId`, `Ticket`, `Cabin` data since they're useless.
